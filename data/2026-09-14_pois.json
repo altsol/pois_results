@@ -1,0 +1,3458 @@
+[
+  {
+    "value": 0.483,
+    "timestamp": 1789344344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789344619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.447,
+    "timestamp": 1789344713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.41,
+    "timestamp": 1789344731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789344761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.25,
+    "timestamp": 1789345202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.483,
+    "timestamp": 1789345244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.8,
+    "timestamp": 1789345483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789345519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.22,
+    "timestamp": 1789345519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.447,
+    "timestamp": 1789345613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789345661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.484,
+    "timestamp": 1789346144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789346419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.448,
+    "timestamp": 1789346513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.35,
+    "timestamp": 1789346531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789346561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.22,
+    "timestamp": 1789347002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.484,
+    "timestamp": 1789347044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.76,
+    "timestamp": 1789347283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789347319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.19,
+    "timestamp": 1789347319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.448,
+    "timestamp": 1789347413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789347461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.483,
+    "timestamp": 1789347944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789348219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.447,
+    "timestamp": 1789348313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.31,
+    "timestamp": 1789348331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789348361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.18,
+    "timestamp": 1789348802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.483,
+    "timestamp": 1789348844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.71,
+    "timestamp": 1789349083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789349119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.16,
+    "timestamp": 1789349119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.448,
+    "timestamp": 1789349213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789349261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.484,
+    "timestamp": 1789349744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789350019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.448,
+    "timestamp": 1789350113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.26,
+    "timestamp": 1789350131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789350161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.14,
+    "timestamp": 1789350602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.484,
+    "timestamp": 1789350644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.66,
+    "timestamp": 1789350883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789350919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.13,
+    "timestamp": 1789350919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.449,
+    "timestamp": 1789351013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789351061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.485,
+    "timestamp": 1789351544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789351819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.447,
+    "timestamp": 1789351913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.21,
+    "timestamp": 1789351931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789351961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.1,
+    "timestamp": 1789352402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.483,
+    "timestamp": 1789352444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.62,
+    "timestamp": 1789352683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789352719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.1,
+    "timestamp": 1789352719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.447,
+    "timestamp": 1789352813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789352861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.483,
+    "timestamp": 1789353344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789353619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.446,
+    "timestamp": 1789353713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.15,
+    "timestamp": 1789353731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789353761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.08,
+    "timestamp": 1789354202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.482,
+    "timestamp": 1789354244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.58,
+    "timestamp": 1789354483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789354519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.09,
+    "timestamp": 1789354519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.446,
+    "timestamp": 1789354613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789354661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.481,
+    "timestamp": 1789355144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789355419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.445,
+    "timestamp": 1789355513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.09,
+    "timestamp": 1789355531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789355561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.05,
+    "timestamp": 1789356002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.481,
+    "timestamp": 1789356044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.54,
+    "timestamp": 1789356283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789356319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.07,
+    "timestamp": 1789356319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.444,
+    "timestamp": 1789356413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789356461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.48,
+    "timestamp": 1789356944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789357219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.444,
+    "timestamp": 1789357313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.04,
+    "timestamp": 1789357331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789357361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.99,
+    "timestamp": 1789357802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.48,
+    "timestamp": 1789357844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.52,
+    "timestamp": 1789358083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789358119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.05,
+    "timestamp": 1789358119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.444,
+    "timestamp": 1789358213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789358261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.48,
+    "timestamp": 1789358744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789359019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.444,
+    "timestamp": 1789359113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 20.0,
+    "timestamp": 1789359131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789359161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.98,
+    "timestamp": 1789359602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.48,
+    "timestamp": 1789359644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.46,
+    "timestamp": 1789359883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789359919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.02,
+    "timestamp": 1789359919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.444,
+    "timestamp": 1789360013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789360061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.479,
+    "timestamp": 1789360544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789360819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.444,
+    "timestamp": 1789360913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.98,
+    "timestamp": 1789360931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789360961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.93,
+    "timestamp": 1789361402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.479,
+    "timestamp": 1789361444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.41,
+    "timestamp": 1789361683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789361719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.97,
+    "timestamp": 1789361719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.443,
+    "timestamp": 1789361813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789361861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.479,
+    "timestamp": 1789362344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789362619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.443,
+    "timestamp": 1789362713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.9,
+    "timestamp": 1789362731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789362761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.91,
+    "timestamp": 1789363202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.479,
+    "timestamp": 1789363244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.37,
+    "timestamp": 1789363483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789363519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.97,
+    "timestamp": 1789363519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.443,
+    "timestamp": 1789363613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789363661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.477,
+    "timestamp": 1789364144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789364419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.443,
+    "timestamp": 1789364513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.88,
+    "timestamp": 1789364531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789364561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.91,
+    "timestamp": 1789365002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.478,
+    "timestamp": 1789365044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.37,
+    "timestamp": 1789365283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789365319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.96,
+    "timestamp": 1789365319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.442,
+    "timestamp": 1789365413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789365461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.479,
+    "timestamp": 1789365944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789366219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.443,
+    "timestamp": 1789366313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.83,
+    "timestamp": 1789366331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789366361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.88,
+    "timestamp": 1789366802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.479,
+    "timestamp": 1789366844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.35,
+    "timestamp": 1789367083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789367119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.94,
+    "timestamp": 1789367119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.443,
+    "timestamp": 1789367213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789367261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.478,
+    "timestamp": 1789367744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789368019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.442,
+    "timestamp": 1789368113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.77,
+    "timestamp": 1789368131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789368161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.84,
+    "timestamp": 1789368602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.477,
+    "timestamp": 1789368644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.28,
+    "timestamp": 1789368883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789368919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.89,
+    "timestamp": 1789368919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.441,
+    "timestamp": 1789369013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789369061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.476,
+    "timestamp": 1789369544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789369819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.44,
+    "timestamp": 1789369913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.72,
+    "timestamp": 1789369931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789369961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.85,
+    "timestamp": 1789370402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.476,
+    "timestamp": 1789370444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.25,
+    "timestamp": 1789370683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789370719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.87,
+    "timestamp": 1789370719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.44,
+    "timestamp": 1789370813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789370861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.475,
+    "timestamp": 1789371344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789371619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789371713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.69,
+    "timestamp": 1789371731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789371761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.74,
+    "timestamp": 1789372202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789372244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.25,
+    "timestamp": 1789372483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789372519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.88,
+    "timestamp": 1789372519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789372613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789372661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789373144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789373419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789373513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.6,
+    "timestamp": 1789373531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789373561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.76,
+    "timestamp": 1789374002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789374044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.19,
+    "timestamp": 1789374283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789374319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.85,
+    "timestamp": 1789374319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.437,
+    "timestamp": 1789374413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789374461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789374944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789375219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789375313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.64,
+    "timestamp": 1789375331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789375361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.73,
+    "timestamp": 1789375802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789375844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.17,
+    "timestamp": 1789376083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789376119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.84,
+    "timestamp": 1789376119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.437,
+    "timestamp": 1789376213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789376261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789376744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789377019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.437,
+    "timestamp": 1789377113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.58,
+    "timestamp": 1789377131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789377161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.73,
+    "timestamp": 1789377602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.472,
+    "timestamp": 1789377644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.18,
+    "timestamp": 1789377883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789377919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.79,
+    "timestamp": 1789377919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.436,
+    "timestamp": 1789378013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789378061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.472,
+    "timestamp": 1789378544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789378819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.437,
+    "timestamp": 1789378913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.53,
+    "timestamp": 1789378931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789378961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.75,
+    "timestamp": 1789379402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.472,
+    "timestamp": 1789379444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.1,
+    "timestamp": 1789379683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789379719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.82,
+    "timestamp": 1789379719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.437,
+    "timestamp": 1789379813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789379861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.471,
+    "timestamp": 1789380344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789380619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.437,
+    "timestamp": 1789380713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.48,
+    "timestamp": 1789380731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789380761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.69,
+    "timestamp": 1789381202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789381244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.07,
+    "timestamp": 1789381483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789381519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.72,
+    "timestamp": 1789381519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789381613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789381661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789382144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789382419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789382513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.45,
+    "timestamp": 1789382531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789382561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.55,
+    "timestamp": 1789383002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789383044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.02,
+    "timestamp": 1789383283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789383319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.81,
+    "timestamp": 1789383319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789383413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789383461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789383944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789384219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789384313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.53,
+    "timestamp": 1789384331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789384361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.59,
+    "timestamp": 1789384802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.473,
+    "timestamp": 1789384844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.0,
+    "timestamp": 1789385083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789385119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.8,
+    "timestamp": 1789385119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789385213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789385261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789385744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789386019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789386113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.35,
+    "timestamp": 1789386131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789386161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.61,
+    "timestamp": 1789386602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789386644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 19.02,
+    "timestamp": 1789386883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789386919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.78,
+    "timestamp": 1789386919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789387013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789387061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789387544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789387819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789387913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.4,
+    "timestamp": 1789387931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789387961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.57,
+    "timestamp": 1789388402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789388444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.95,
+    "timestamp": 1789388683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789388719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.71,
+    "timestamp": 1789388719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.439,
+    "timestamp": 1789388813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789388861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789389344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789389619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789389713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.26,
+    "timestamp": 1789389731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789389761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.45,
+    "timestamp": 1789390202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.475,
+    "timestamp": 1789390244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.87,
+    "timestamp": 1789390483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789390519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.72,
+    "timestamp": 1789390519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789390613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789390661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.474,
+    "timestamp": 1789391144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789391419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.438,
+    "timestamp": 1789391513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.28,
+    "timestamp": 1789391531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789391561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.53,
+    "timestamp": 1789392002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.476,
+    "timestamp": 1789392044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.9,
+    "timestamp": 1789392283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789392319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.7,
+    "timestamp": 1789392319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.44,
+    "timestamp": 1789392413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789392461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.477,
+    "timestamp": 1789392944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789393219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.442,
+    "timestamp": 1789393313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.24,
+    "timestamp": 1789393331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789393361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.5,
+    "timestamp": 1789393802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.479,
+    "timestamp": 1789393844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.94,
+    "timestamp": 1789394083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789394119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.7,
+    "timestamp": 1789394119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.444,
+    "timestamp": 1789394213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789394261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.483,
+    "timestamp": 1789394744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789395019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.448,
+    "timestamp": 1789395113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.23,
+    "timestamp": 1789395131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789395161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.46,
+    "timestamp": 1789395602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.487,
+    "timestamp": 1789395644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.86,
+    "timestamp": 1789395883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789395919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.67,
+    "timestamp": 1789395919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.451,
+    "timestamp": 1789396013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789396061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.49,
+    "timestamp": 1789396544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789396819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.455,
+    "timestamp": 1789396913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.2,
+    "timestamp": 1789396931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789396961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.4,
+    "timestamp": 1789397402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.493,
+    "timestamp": 1789397444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.85,
+    "timestamp": 1789397683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789397719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.64,
+    "timestamp": 1789397719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.457,
+    "timestamp": 1789397813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789397861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.496,
+    "timestamp": 1789398344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789398619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.459,
+    "timestamp": 1789398713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.08,
+    "timestamp": 1789398731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789398761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.4,
+    "timestamp": 1789399202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.496,
+    "timestamp": 1789399244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.83,
+    "timestamp": 1789399483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789399519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.6,
+    "timestamp": 1789399519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.459,
+    "timestamp": 1789399613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789399661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.497,
+    "timestamp": 1789400144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789400419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.46,
+    "timestamp": 1789400513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.05,
+    "timestamp": 1789400531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789400561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.37,
+    "timestamp": 1789401002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.497,
+    "timestamp": 1789401044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.83,
+    "timestamp": 1789401283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789401319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.66,
+    "timestamp": 1789401319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.46,
+    "timestamp": 1789401413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789401461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.498,
+    "timestamp": 1789401944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789402219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.461,
+    "timestamp": 1789402313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.06,
+    "timestamp": 1789402331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789402361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.37,
+    "timestamp": 1789402802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.498,
+    "timestamp": 1789402844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.78,
+    "timestamp": 1789403083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789403119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.6,
+    "timestamp": 1789403119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.46,
+    "timestamp": 1789403213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789403261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.499,
+    "timestamp": 1789403744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789404019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.462,
+    "timestamp": 1789404113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.06,
+    "timestamp": 1789404131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789404161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.36,
+    "timestamp": 1789404602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.5,
+    "timestamp": 1789404644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.79,
+    "timestamp": 1789404883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789404919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.58,
+    "timestamp": 1789404919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.463,
+    "timestamp": 1789405013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789405061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.501,
+    "timestamp": 1789405544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789405819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.463,
+    "timestamp": 1789405913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 19.0,
+    "timestamp": 1789405931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789405961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.34,
+    "timestamp": 1789406402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.502,
+    "timestamp": 1789406444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.74,
+    "timestamp": 1789406683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789406719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.59,
+    "timestamp": 1789406719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.463,
+    "timestamp": 1789406813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789406861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.501,
+    "timestamp": 1789407344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789407619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.464,
+    "timestamp": 1789407713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.96,
+    "timestamp": 1789407731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789407761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.3,
+    "timestamp": 1789408202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.502,
+    "timestamp": 1789408244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.72,
+    "timestamp": 1789408483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789408519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.57,
+    "timestamp": 1789408519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.465,
+    "timestamp": 1789408613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789408661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.502,
+    "timestamp": 1789409144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789409419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.466,
+    "timestamp": 1789409513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.96,
+    "timestamp": 1789409531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789409561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.31,
+    "timestamp": 1789410002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.504,
+    "timestamp": 1789410044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.73,
+    "timestamp": 1789410283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789410319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.57,
+    "timestamp": 1789410319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.467,
+    "timestamp": 1789410413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789410461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.505,
+    "timestamp": 1789410944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789411219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.468,
+    "timestamp": 1789411313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.91,
+    "timestamp": 1789411331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789411361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.27,
+    "timestamp": 1789411802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.506,
+    "timestamp": 1789411844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.68,
+    "timestamp": 1789412083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789412119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.53,
+    "timestamp": 1789412119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789412213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789412261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789412744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789413019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789413113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.89,
+    "timestamp": 1789413131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789413161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.24,
+    "timestamp": 1789413602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789413644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.65,
+    "timestamp": 1789413883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789413919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.54,
+    "timestamp": 1789413919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789414013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789414061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789414544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789414819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789414913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.87,
+    "timestamp": 1789414931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789414961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.23,
+    "timestamp": 1789415402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.507,
+    "timestamp": 1789415444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.65,
+    "timestamp": 1789415683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789415719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.5,
+    "timestamp": 1789415719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789415813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789415861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.507,
+    "timestamp": 1789416344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789416619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789416713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.85,
+    "timestamp": 1789416731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789416761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.22,
+    "timestamp": 1789417202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.507,
+    "timestamp": 1789417244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.62,
+    "timestamp": 1789417483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789417519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.52,
+    "timestamp": 1789417519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789417613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789417661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.507,
+    "timestamp": 1789418144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789418419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789418513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.8,
+    "timestamp": 1789418531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789418561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.2,
+    "timestamp": 1789419002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.507,
+    "timestamp": 1789419044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.59,
+    "timestamp": 1789419283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789419319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.48,
+    "timestamp": 1789419319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789419413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789419461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789419944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789420219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789420313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.77,
+    "timestamp": 1789420331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789420361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.17,
+    "timestamp": 1789420802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789420844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.58,
+    "timestamp": 1789421083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789421119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.49,
+    "timestamp": 1789421119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789421213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789421261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789421744,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789422019,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789422113,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.75,
+    "timestamp": 1789422131,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789422161,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.16,
+    "timestamp": 1789422602,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.509,
+    "timestamp": 1789422644,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.57,
+    "timestamp": 1789422883,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789422919,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.47,
+    "timestamp": 1789422919,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789423013,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789423061,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789423544,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789423819,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789423913,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.74,
+    "timestamp": 1789423931,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789423961,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.13,
+    "timestamp": 1789424402,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789424444,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.56,
+    "timestamp": 1789424683,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789424719,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.46,
+    "timestamp": 1789424719,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789424813,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789424861,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789425344,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789425619,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789425713,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.71,
+    "timestamp": 1789425731,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789425761,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.13,
+    "timestamp": 1789426202,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.509,
+    "timestamp": 1789426244,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.53,
+    "timestamp": 1789426483,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789426519,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.45,
+    "timestamp": 1789426519,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789426613,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789426661,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789427144,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789427419,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.469,
+    "timestamp": 1789427513,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.68,
+    "timestamp": 1789427531,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789427561,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.12,
+    "timestamp": 1789428002,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789428044,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.52,
+    "timestamp": 1789428283,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789428319,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.44,
+    "timestamp": 1789428319,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789428413,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789428461,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.508,
+    "timestamp": 1789428944,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789429219,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789429313,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.66,
+    "timestamp": 1789429331,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a1"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789429361,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.09,
+    "timestamp": 1789429802,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b1"
+  },
+  {
+    "value": 0.507,
+    "timestamp": 1789429844,
+    "feature": "water_pressure",
+    "location": "pois_sisi_a"
+  },
+  {
+    "value": 18.5,
+    "timestamp": 1789430083,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_a2"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789430119,
+    "feature": "flow",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 18.43,
+    "timestamp": 1789430119,
+    "feature": "moisture_soil_30",
+    "location": "pois_sisi_b2"
+  },
+  {
+    "value": 0.47,
+    "timestamp": 1789430213,
+    "feature": "water_pressure",
+    "location": "pois_sisi_b"
+  },
+  {
+    "value": 0.0,
+    "timestamp": 1789430261,
+    "feature": "flow",
+    "location": "pois_sisi_a"
+  }
+]
