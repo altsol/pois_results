@@ -40,3 +40,19 @@ Seasonal water consumption for Zones A and B was estimated by extrapolating meas
 | Reduction in required travel and on-site presence — routine operation | **71–82%** |
 
 The **routine-operation scenario** assumes one inspection visit every 15 days for both automated zones (A+B), compared with **18 actual visits to reference Zone C**, including two unsuccessful visits due to water unavailability and one additional visit for divided irrigation. The **corrective-visits scenario** additionally accounts for three exceptional visits required to resolve equipment failures during the monitoring period. These exceptional visits are counted only once and are not extrapolated across the season. Irrigation operating time represents required on-site presence rather than exclusively active labour, as other agricultural activities may take place during irrigation.
+
+---
+
+<p align="center">
+  <a href="https://european-union.europa.eu/">
+    <img src="https://rea.ec.europa.eu/sites/default/files/styles/embed_medium/public/2026-10/eu_funded_en_0.jpg?itok=fI6Otcjw" alt="Funded by the European Union" width="300">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://horizon-openagri.eu/">
+    <img src="https://raw.githubusercontent.com/agstack/OpenAgri-UserDashboard/main/public/logo.png" alt="OpenAgri" width="180">
+  </a>
+</p>
+
+---
+
+*This dataset is part of a sub-project that has received funding from the European Union's Horizon Europe research and innovation programme under project OpenAgri (grant agreement No 101134083)*
